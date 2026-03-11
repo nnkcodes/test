@@ -51,3 +51,5 @@ button:active{
 .btn:active{
     background-color: hsl(35, 100%, 75%);
 }
+.v2{
+    font-size: 12px;}

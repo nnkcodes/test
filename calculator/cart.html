@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables</title>
+</head>
+<body>
+    
+
+    <button onclick="console.log(`Cart quantity: ${quantity}`);">Show Quantity</button>
+    <button onclick="quantity ++; console.log(`Cart quantity: ${quantity}`);">Add to Cart</button>
+    <button onclick="quantity += 2; console.log(`Cart quantity : ${quantity}`);">+2</button>
+    <button onclick="quantity += 3; console.log(`Cart quantity: ${quantity}`);">+3</button>
+    <button onclick="quantity = 0; console.log(`Cart Quantity:${quantity}`)">Reset Cart</button>
+
+    <script>
+     
+     let quantity = 0;
+
+     let name = "Narendra"
+
+     console.log(name)
+
+     let fullname = name;
+     console.log(`My name is: ${name}`)
+
+
+     let coffe = 50;
+
+     let bagels = 30*2;
+     
+     let soup = 90;
+
+     let total = coffe + bagels + soup;
+
+     console.log(`Food cost: ${total}`)
+
+     const tax = total*0.1;
+
+     let totalFoodCost = total;
+
+     
+
+   
+
+     console.log(`Tax 10%: ${tax}`)
+     console.log(`Cost of food: ${totalFoodCost + tax }`)
+
+    </script>
+
+</body>
+</html>
